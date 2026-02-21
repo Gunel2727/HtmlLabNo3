@@ -1,0 +1,110 @@
+body {
+    background: #89d68e;
+    background: linear-gradient(90deg, rgba(137, 214, 142, 1) 39%, rgba(61, 209, 122, 1) 50%);
+    width:100vw;
+    height:100vh;
+}
+
+.container{
+    width:600px;
+    height:800px;
+    background-color:white;
+    margin:30px auto;
+    border-radius:20px;
+    position:relative;
+}
+
+.green-container{
+    width:570px;
+    height:350px;
+    position: absolute;
+    top:13px;
+    right:650px;
+    border-radius:10px;
+    background-color: rgb(21, 184, 129);
+}
+
+.green-container .profile{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    background-color:white;
+    position: absolute;
+    top:23px;
+    left:170px;
+}
+
+.green-container .profile i{
+    position: absolute;
+    top: 57px;
+    left:43px;
+    font-size:90px;
+}
+
+.green-container .profile h1,p{
+    position: absolute;
+    top:200px;
+    left:20px;
+    color:white;
+}
+
+.green-container .profile p{
+    margin-top:65px;
+    font-size: 18px;
+    width:300px;
+}
+
+.container .socials .social{
+    display:flex;
+}
+.socials .social b{
+    color:green;
+}
+.container .socials{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    position: absolute;
+    bottom:200px;
+    left:20px;
+   
+}
+
+.container .socials .social b{
+    margin-bottom:6px;
+    margin-left:30px;
+    display:block;
+    
+}
+.container .socials .social b a{
+    text-decoration:none;
+    color:green;
+}
+
+
+.socials .social i{
+    font-size:40px;
+    position: relative;
+    top:8px;
+}
+
+.socials .social .desc .contact{
+    font-size:25px;
+}
+
+.footer{
+    width:550px;
+    height:150px;
+    background-color:rgb(71, 199, 110);
+    position:absolute;
+    bottom:50px;
+    left:690px;
+    border-radius:20px;
+}
+
+.footer ul{
+    list-style-type: none;
+    display:flex;
+    gap:70px;
+    font-size:50px;
+}
